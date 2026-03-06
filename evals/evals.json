@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "prompt": "I have 2 Atlas 800I A2 servers, each with 8 Ascend 910B2 NPUs (64GB). I want to deploy DeepSeek-V3 (671B MoE model) with SGLang. The average input is 4000 tokens and output is 1000 tokens. Can you help me find the optimal configuration?",
+    "expected_output": "Configuration analysis with TP/EP/DP recommendations, memory calculations, and launch scripts",
+    "files": []
+  },
+  {
+    "id": 2,
+    "prompt": "I need to set up PD separation for DeepSeek-R1 on 4 servers with 16 NPUs each. The prefill servers should handle long contexts (8K input) and decode servers should maximize throughput. Help me configure this.",
+    "expected_output": "PD separation configuration with prefill and decode server scripts, router configuration",
+    "files": []
+  },
+  {
+    "id": 3,
+    "prompt": "I have a single server with 8 Ascend 910B4 NPUs (32GB each). I want to run Qwen2.5-72B. What's the best configuration? Should I use quantization?",
+    "expected_output": "Memory analysis showing if model fits, quantization recommendation if needed, configuration options",
+    "files": []
+  }
+]
